@@ -1,3 +1,5 @@
+// Cloudflare config for the Workers Builds project. The Pages project
+// (youssefm.pages.dev) ignores this file and serves the ./public directory.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "youssef-portfolio",
